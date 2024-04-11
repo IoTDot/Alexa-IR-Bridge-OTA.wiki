@@ -5,4 +5,4 @@ The firmware can be downloaded from [Alexa-IR-Bridge-OTA](https://github.com/IoT
 * [Problems](https://github.com/IoTDot/Alexa-IR-Bridge-OTA/wiki/Problems)
 * [Wiring](https://github.com/IoTDot/Alexa-IR-Bridge-OTA/wiki/Wiring)
 * [In the future](https://github.com/IoTDot/Alexa-IR-Bridge-OTA/wiki/To-implement)
-* [To do] (https://github.com/IoTDot/Alexa-IR-Bridge-OTA/wiki/To-do)
+* [To do](https://github.com/IoTDot/Alexa-IR-Bridge-OTA/wiki/To-do)
