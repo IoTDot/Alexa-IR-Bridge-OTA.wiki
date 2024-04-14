@@ -1,3 +1,5 @@
 1. Add the functionality to change WiFi settings via the web :heavy_check_mark: DONE
-2. Add the functionality to configure IR codes for given devices and rename these devices
-3. Add the functionality of reading IR codes via the web and saving them for the selected devices
+2. Adding new devices via the web interface
+3. Renaming existing devices via the web interface
+3. Configuration or change of protocols and IR codes via web interface
+4. Add the functionality of reading IR codes via the web interface and saving them for the selected devices
