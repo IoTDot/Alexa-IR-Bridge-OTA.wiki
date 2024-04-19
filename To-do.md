@@ -4,4 +4,4 @@
 3. Configuration or change of protocols and IR codes via web interface
 4. Add the functionality of reading IR codes via the web interface and saving them for the selected devices
 5. Add access to hotspot configuration via DNS http://iralexa :heavy_check_mark: DONE
-6. Add access to hotspot configuration via static IP 4.4.4.4
+6. Add access to hotspot configuration via static IP 4.4.4.4 :heavy_check_mark: DONE
