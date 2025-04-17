@@ -21,6 +21,21 @@ Znajdź adres IP urządzenia (możesz go sprawdzić np. na liście klientów w u
 W przeglądarce internetowej wpisz adres IP urządzenia (np. http://192.168.50.254:8080). Wymagane jest dopisanie portu 8080 do adresu IP
 
 Zobaczysz interfejs webowy do zarządzania urządzeniami.
+
+***
+
+Jeśli masz włączoną obsługę mDNS na komputerze możesz otworzyć konfigurator używając adresu http://iralexa.local:8080/
+
+Jeśli nie masz włączonej obsługi mDNS, możesz to zrobić za pomocą wpisu do rejestru. W folderze "Addons" znajduje się plik "enable_mdns.reg", uruchomienie go spowoduje utworzenie klucza DNSClient i dodanie wartości 1 DWORD o nazwie EnableMulticast
+
+W niektórych przypadkach może być wymagane zainstalowanie Bonjour Print Services od Apple. W folderze "Addons" znajduje się plik BonjourPSSetup.exe. Dostępny również do pobrania z https://support.apple.com/en-us/106380
+
+Dla Linuxa może być wymagane zainstalowanie Avahi
+
+Po instalacji restartujemy komputer
+
+***
+
 Aby dodać nowe urządzenie, wypełnij pola
 
 Nazwę, pod jaką Alexa ma rozpoznawać urządzenie (np. "TV"). Używaj prostych nazw.
