@@ -6,3 +6,4 @@ The firmware can be downloaded from [Alexa-IR-Bridge-OTA](https://github.com/IoT
 * [Problems](https://github.com/IoTDot/Alexa-IR-Bridge-OTA/wiki/Problems)
 * [Wiring](https://github.com/IoTDot/Alexa-IR-Bridge-OTA/wiki/Wiring)
 * [To do](https://github.com/IoTDot/Alexa-IR-Bridge-OTA/wiki/To-do)
+* [REQUIRED/ADDITIONAL LIBRARIES](https://github.com/IoTDot/Alexa-IR-Bridge-OTA/wiki/Install-libraries-for-VSCode-PlatformIO)
