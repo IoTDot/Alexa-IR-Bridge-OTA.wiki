@@ -24,18 +24,6 @@ Zobaczysz interfejs webowy do zarządzania urządzeniami.
 
 ***
 
-Jeśli masz włączoną obsługę mDNS na komputerze możesz otworzyć konfigurator używając adresu http://iralexa.local:8080/
-
-Jeśli nie masz włączonej obsługi mDNS, możesz to zrobić za pomocą wpisu do rejestru. W folderze "Addons" znajduje się plik "enable_mdns.reg", uruchomienie go spowoduje utworzenie klucza DNSClient i dodanie wartości 1 DWORD o nazwie EnableMulticast
-
-W niektórych przypadkach może być wymagane zainstalowanie Bonjour Print Services od Apple. W folderze "Addons" znajduje się plik BonjourPSSetup.exe. Dostępny również do pobrania z https://support.apple.com/en-us/106380
-
-Dla Linuxa może być wymagane zainstalowanie Avahi
-
-Po instalacji restartujemy komputer
-
-***
-
 Aby dodać nowe urządzenie, wypełnij pola
 
 Nazwę, pod jaką Alexa ma rozpoznawać urządzenie (np. "TV"). Używaj prostych nazw.
@@ -58,3 +46,13 @@ Wydawanie Poleceń: Możesz teraz sterować urządzeniami głosowo, np.:
 "Alexa, włącz TV"
 "Alexa, wyłącz TV"
 (Uwaga: Każde polecenie (włącz/wyłącz) wysyła ten sam, zdefiniowany kod IR. Dla wielu urządzeń jest to kod przełączający zasilanie ON/OFF).
+
+## 4. Pełny Przegląd Stanu LED
+
+| Stan urządzenia                                                  | Miganie / świecenie LED               |
+|------------------------------------------------------------------|---------------------------------------|
+| **Brak zapisanych sieci / tryb AP WiFiManager**                  | LED ciągle świeci                     |
+| **Połączenie z domową siecią Wi‑Fi**                             | 3× szybkie mrugnięcie, potem LED OFF  |
+| **Wejście w konfigurator Web UI (3× kliknięcie przycisku BOOT)** | 3× szybkie mrugnięcie, potem LED ON   |
+| **Zapis konfiguracji w Web UI**                                  | 5× szybkie mrugnięcie, potem LED ON   |
+| **Normalne działanie (po połączeniu Wi‑Fi, poza konfiguracją)**  | LED OFF (HIGH na wyjściu)             |
