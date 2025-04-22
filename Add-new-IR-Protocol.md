@@ -49,13 +49,18 @@ i dopisz swój protokół:
 ---
 
 ### 3. (Opcjonalnie) Aktualizacja `ALLOWED_BITS`
-Jeśli domyślna liczba bitów protokołu nie znajduje się w `ALLOWED_BITS[]`, nie będzie wyświetlać się na liście wyboru w Webinterfejsie, więc w `Protocols.h` dopisz ją:
+Jeśli domyślna liczba bitów protokołu nie znajduje się w `ALLOWED_BITS[]`, w pliku `Protocols.h` dopisz ją. W przeciwnym wypadku zostanie odrzucona przez backend i urządzenie się nie doda lub nie zadziała:
 
 ```cpp
 const uint16_t ALLOWED_BITS[] = {
-  12, 13, 15, 16, 24, 28, 32, 36, 48, /* nowy: 32 opcjonalnie bez zmian */
+  8, 12, 13, 14, 15, 16, 20, 24, 28, 32, 36, 38, 48, /* nowy: 32 opcjonalnie bez zmian */
 };
 ```
+Jeśli liczba bitów protokołu nie jest dodana  w `Webinterface.cpp` w części JavaScript, nie będzie wyświetlana na liście wyboru w Webinterface, więc tak samo należy dodać nową wartość:
+
+    <script> 
+        const allowedBits = [8, 12, 13, 14, 15, 16, 20, 24, 28, 32, 36, 38, 48];
+    </script>
 
 Nie zapomnij zwiększyć `ALLOWED_BITS_COUNT`, jeśli dodałeś nową wartość. (prawdopodobnie niewymagane)
 
