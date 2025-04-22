@@ -47,12 +47,12 @@ Wydawanie Poleceń: Możesz teraz sterować urządzeniami głosowo, np.:
 "Alexa, wyłącz TV"
 (Uwaga: Każde polecenie (włącz/wyłącz) wysyła ten sam, zdefiniowany kod IR. Dla wielu urządzeń jest to kod przełączający zasilanie ON/OFF).
 
-## 4. Pełny Przegląd Stanu LED
+## 4. Pełny przegląd stanu diody LED
 
-| Stan urządzenia                                                  | Miganie / świecenie LED               |
-|------------------------------------------------------------------|---------------------------------------|
-| **Brak zapisanych sieci / tryb AP WiFiManager**                  | LED ciągle świeci                     |
-| **Połączenie z domową siecią Wi‑Fi**                             | 3× szybkie mrugnięcie, potem LED OFF  |
-| **Wejście w konfigurator Web UI (3× kliknięcie przycisku BOOT)** | 3× szybkie mrugnięcie, potem LED ON   |
-| **Zapis konfiguracji w Web UI**                                  | 5× szybkie mrugnięcie, potem LED ON   |
-| **Normalne działanie (po połączeniu Wi‑Fi, poza konfiguracją)**  | LED OFF (HIGH na wyjściu)             |
+| Stan urządzenia                                                  | Miganie / świecenie LED              |
+|------------------------------------------------------------------|--------------------------------------|
+| **Brak zapisanych sieci / tryb AP WiFiManager**                  | LED ciągle świeci                    |
+| **Połączenie z domową siecią Wi‑Fi**                             | 3× szybkie mrugnięcie, potem LED OFF |
+| **Wejście w konfigurator Web UI (3× kliknięcie przycisku BOOT)** | 3× szybkie mrugnięcie, potem LED ON  |
+| **Zapis konfiguracji w Web UI**                                  | 5× szybkie mrugnięcie, potem LED ON  |
+| **Normalne działanie (po połączeniu Wi‑Fi, poza konfiguracją)**  | LED OFF------------------            |
