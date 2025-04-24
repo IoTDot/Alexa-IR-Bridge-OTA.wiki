@@ -9,7 +9,6 @@ This Python script automates the process of uploading and flashing compiled firm
 - Lists COM ports on the remote host via Python `serial.tools.list_ports`.
 - Detects chip type and verifies flash chip ID token.
 - Runs `erase_flash` and `write_flash` operations with live output logging.
-- Respects environment variables and skips upload in CI (GitHub Actions).
 - Configurable timeouts, baud rates, and output directories.
 
 ## Prerequisites
@@ -96,18 +95,6 @@ Modify this as needed for your custom boards or tokens.
    - Run `erase_flash` and `write_flash` with live console output.
 
 Logs are printed with timestamps, log levels, and human-readable symbols.
-
-## GitHub Actions
-
-The script automatically skips upload steps when running in GitHub Actions (detects `GITHUB_ACTIONS` variable):
-
-```python
-if os.environ.get("GITHUB_ACTIONS"):
-    logger.info("CI detected – skip post-build.")
-    return
-```
-
-Use this to build your firmware artifacts without flashing in CI.
 
 ## Logging
 
